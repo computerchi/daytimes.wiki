@@ -3,11 +3,12 @@ A number of features are to be added to this site for the foreseeable future. Fe
 
 Here is the list of features:
 * [x] Hijri date calculation from Julian and Gregorian
-* [ ] Christian Easter
-* [ ] Jewish Easter
-* [ ] Convert Julian to Pariatian (Persian?)
+* [x] Christian Easter
+* [x] Julian Easter
+* [x] Gregorian to hijri converter and vice-versa
+* [ ] Convert Julian to Persian
 * [ ] Julian calendar
 * [ ] Qubtic calendar
-* [ ] Gregorian to hijri converter and vice-versa
 * [ ] Islamic calendar of events
+* [ ] Jewish Easter
 
