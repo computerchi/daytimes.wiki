@@ -6,9 +6,9 @@ Here is the list of features:
 * [x] Christian Easter
 * [x] Julian Easter
 * [x] Gregorian to hijri converter and vice-versa
-* [ ] Convert Julian to Persian
-* [ ] Julian calendar
-* [ ] Qubtic calendar
+* [x] Persian/Jalali calendar
+* [x] Julian calendar
+* [ ] Cobtic calendar
 * [ ] Islamic calendar of events
 * [ ] Jewish Easter
 
