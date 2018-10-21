@@ -10,7 +10,7 @@ Here is the list of features:
 * [ ] Islamic calendar of events
 * [x] Christian Easter
 * [x] Julian Easter
-* [ ] Jewish Easter (Pesach)
+* [x] Jewish Easter (Pesach)
 * [ ] Sea current: Haml & Fasad
 * [ ] Sea state: Hi/Lo tide
 * [ ] Average humidity & Temperatures 
