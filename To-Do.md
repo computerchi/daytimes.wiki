@@ -10,5 +10,11 @@ Here is the list of features:
 * [x] Julian calendar
 * [ ] Cobtic calendar
 * [ ] Islamic calendar of events
-* [ ] Jewish Easter
+* [ ] Jewish Easter (Pesach)
+* [ ] Jewish calendar
+* [ ] Node version of jTimes with Terminal input and File output
+* [ ] Sea state: Hi/Lo tide
+* [ ] Sea current: Haml & Fasad
+* [ ] Average humidity & Temperatures 
+* [ ] World cities (~2000)
 
