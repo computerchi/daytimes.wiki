@@ -5,7 +5,7 @@ Here is the list of features:
 * [x] Hijri calendar
 * [x] Persian/Jalali calendar
 * [x] Julian calendar
-* [ ] Cobtic calendar
+* [x] Cobtic calendar
 * [ ] Jewish calendar
 * [ ] Islamic calendar of events
 * [x] Christian Easter
