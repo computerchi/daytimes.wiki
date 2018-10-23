@@ -1,7 +1,7 @@
 # To Do List
 A number of features are to be added to this site for the foreseeable future. Features will be marked as they are completed.
 
-##features:
+## features:
 * [x] Hijri calendar
 * [x] Persian/Jalali calendar
 * [x] Julian calendar
@@ -16,7 +16,7 @@ A number of features are to be added to this site for the foreseeable future. Fe
 * [ ] Average humidity & Temperatures 
 * [ ] World cities (~2000)
 
-##Optional:
+## Optional:
 * [x] Copy Table button on jTimes view
 * [ ] Node version of jTimes with Terminal input and File output
 
